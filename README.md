@@ -18,4 +18,4 @@ HTML, CSS, JavaScript. No frameworks, no build step.
 Open `index.html` in a browser.
 
 ## Live demo
-Enable GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
+https://manjunathareddys947-code.github.io/FocusFlow/
