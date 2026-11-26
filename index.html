@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusFlow — Study Smarter</title>
+  <meta name="author" content="Manjunatha Reddy S (20241CSE0212)">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#" class="logo">Focus<span>Flow</span></a>
+      <ul>
+        <li><a href="#timer">Timer</a></li>
+        <li><a href="#tasks">Tasks</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <h1>Study smarter, not longer.</h1>
+      <p id="quote">Loading a little motivation...</p>
+      <button id="new-quote" class="btn ghost">New quote</button>
+    </section>
+  </header>
+
+  <main>
+    <section id="timer" class="card">
+      <h2>Pomodoro Timer</h2>
+      <div class="modes">
+        <button class="mode active" data-min="25">Focus</button>
+        <button class="mode" data-min="5">Short Break</button>
+        <button class="mode" data-min="15">Long Break</button>
+      </div>
+      <div id="time" aria-live="polite">25:00</div>
+      <div class="controls">
+        <button id="start" class="btn">Start</button>
+        <button id="reset" class="btn ghost">Reset</button>
+      </div>
+      <p class="muted">Sessions completed: <strong id="sessions">0</strong></p>
+    </section>
+
+    <section id="tasks" class="card">
+      <h2>Today's Tasks</h2>
+      <form id="task-form">
+        <input id="task-input" type="text" placeholder="e.g. Finish DBMS assignment" required maxlength="100">
+        <button class="btn" type="submit">Add</button>
+      </form>
+      <ul id="task-list"></ul>
+      <p class="muted" id="task-count"></p>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>FocusFlow uses the Pomodoro technique: work for 25 minutes, then take a short break. After four sessions, take a longer one. Your tasks are saved in your browser, so they're still there when you come back.</p>
+      <p class="muted">Built with HTML, CSS and JavaScript for the Web Technology Lab.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 FocusFlow · Web Tech Lab Project</p>
+    <p>Made by Manjunatha Reddy S · 20241CSE0212</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
